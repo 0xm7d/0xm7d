@@ -68,16 +68,15 @@
 
 ## 📊 GitHub Stats
 
+
+## 📊 GitHub Stats
+
 <div align="center">
-  
-![](https://github-readme-stats.vercel.app/api?username=0xm7d&theme=dark&hide_border=true&include_all_commits=true&count_private=true)
-  
-![](https://github-readme-streak-stats.herokuapp.com/?user=0xm7d&theme=dark&hide_border=true)
-  
-![](https://github-readme-stats.vercel.app/api/top-langs/?username=0xm7d&theme=dark&hide_border=true&layout=compact)
+
+![GitHub Stats](https://github-stats-extended.vercel.app/api?username=0xm7d&theme=dark&hide_border=true&show_icons=true)
+
+![GitHub Streak](https://streak-stats.demolab.com/?user=0xm7d&theme=dark&hide_border=true)
+
+![Top Languages](https://github-stats-extended.vercel.app/api/top-langs/?username=0xm7d&theme=dark&hide_border=true&layout=compact&langs_count=8)
 
 </div>
-
-<p >
-<div href="#-my-github-stats--"><img width="80%" src="https://gstats.buddies-dev.de/api/top-langs?username=0xm7d&layout=compact&theme=dark&title_color=FFC300&text_color=CDD6F4&bg_color=090D13&border_radius=5&langs_count=8&card_width=600" /></div>
-</p>
