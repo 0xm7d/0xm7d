@@ -66,8 +66,6 @@
 
 ---
 
-## 📊 GitHub Stats
-
 
 ## 📊 GitHub Stats
 
