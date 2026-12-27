@@ -73,7 +73,8 @@
 
 ![GitHub Stats](https://github-stats-extended.vercel.app/api?username=0xm7d&theme=dark&hide_border=true&show_icons=true)
 
-![GitHub Streak](https://streak-stats.demolab.com/?user=0xm7d&theme=dark&hide_border=true)
+
+![GitHub Streak](https://github-readme-streak-stats-eight.vercel.app/?user=0xm7d&theme=dark&hide_border=true)
 
 ![Top Languages](https://github-stats-extended.vercel.app/api/top-langs/?username=0xm7d&theme=dark&hide_border=true&layout=compact&langs_count=8)
 
