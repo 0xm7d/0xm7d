@@ -27,11 +27,11 @@
 
 ### Languages
 
-![c](https://img.shields.io/badge/c-black?style=flat-square&logo=c)
-![cpp](https://img.shields.io/badge/c++-black?style=flat-square&logo=c%2B%2B)
-![assembly](https://img.shields.io/badge/assembly-black?style=flat-square&logo=assembly)
 ![python](https://img.shields.io/badge/python-black?style=flat-square&logo=python)
+![php](https://img.shields.io/badge/php-black?style=flat-square&logo=php)
+![c](https://img.shields.io/badge/c-black?style=flat-square&logo=c)
 ![javascript](https://img.shields.io/badge/javascript-black?style=flat-square&logo=javascript)
+![SQL](https://img.shields.io/badge/SQL-black?style=flat-square&logo=sql)
 ![Bash Scripting](https://img.shields.io/badge/Bash-Script-bluet)
 
 ### Technologies & Frameworks
